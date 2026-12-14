@@ -2,7 +2,7 @@
 
 My coursework for Harvard's CS50x: problem set solutions and study notes, organized by week.
 
-This repository is a public proof of my work(not intended for plagiarism). Solutions are not shared, in line with CS50's academic honesty policy.
+This repository is a public record of my own work. It is not meant to be copied, in line with CS50's academic honesty policy.
 
 ## Contents
 
